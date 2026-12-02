@@ -3,7 +3,14 @@ name = "rs-strs2tinylut2zeek"
 version = "0.1.0"
 edition = "2024"
 
+description = "Converts the strings to zstd seekable w/ LUT."
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-strs2tinylut2zeek"
+documentation = "https://docs.rs/rs-strs2tinylut2zeek/latest"
+keywords = ["zstd", "lut", "seekable", "convert", "wasi"]
+
 exclude = [
+  "strs2tinylut2zeek.wasm",
 ]
 
 [lints.rust]
